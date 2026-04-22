@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kyzy Store</title>
+
+<style>
+body {
+  background: url('https://i.pinimg.com/236x/de/ac/e1/deace1d49eaeb09035359a77fcea97b2.jpg') no-repeat center;
+  background-size: cover;
+  text-align: center;
+  height: 100vh;
+  padding: 10px;
+  color: white;
+  font-family: Arial;
+}
+
+.card {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 300px;
+  margin: auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>KYZY SMM</h1>
+
+<div class="card">
+  <h2>👥 Followers Instagram</h2>
+
+  <input type="text" placeholder="Masukkan link Instagram"><br><br>
+
+  <select>
+    <option>100 Followers - 1K</option>
+    <option>200 Followers - 2K</option>
+    <option>300 Followers - 3K</option>
+    <option>400 Followers - 4K</option>
+    <option>500 Followers - 5K</option>
+    <option>600 Followers - 6K</option>
+    <option>700 Followers - 7K</option>
+    <option>800 Followers - 8K</option>
+    <option>900 Followers - 9K</option>
+    <option>1000 Followers - 10K</option>
+  </select><br><br>
+
+  <a href="https://api.whatsapp.com/send?phone=62895324562321&text=Halo%20Admin%0ASaya%20mau%20order%20Instagram%20Followers" target="_blank">
+    🚀 Order Sekarang
+  </a>
+
+</div>
+
+</body>
+</html>
